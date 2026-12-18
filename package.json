@@ -1,0 +1,21 @@
+{
+  "name": "mk-bot",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "node puter-login.js",
+    "deploy-commands": "node deploy-commands.js",
+    "puter:login": "node puter-login.js",
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=24.17.0"
+  },
+  "dependencies": {
+    "@heyputer/puter.js": "latest",
+    "discord.js": "^14.19.3",
+    "dotenv": "^16.4.7",
+    "openai": "^5.8.2"
+  }
+}
